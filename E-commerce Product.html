@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce Product Listing</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f2f2f2;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #222;
+    }
+
+    .product-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    article.product {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      width: 260px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-align: center;
+    }
+
+    article.product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+    }
+
+    .product img {
+      max-width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .product h2 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #111;
+    }
+
+    .product p {
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      color: #555;
+      min-height: 40px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #28a745;
+      margin-bottom: 15px;
+      display: block;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #28a745;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #218838;
+    }
+
+    /* Sold Out styling */
+    .sold-out {
+      display: inline-block;
+      background: #aaa;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    .product.sold {
+      opacity: 0.6;
+      pointer-events: none;
+      box-shadow: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Our Products</h1>
+
+  <section class="product-list">
+
+    <article class="product">
+      <img src="https://m.media-amazon.com/images/I/619VdM6orhL.jpg">
+      <h2>Eco Water Bottle</h2>
+      <p>Reusable stainless steel bottle, keeps drinks cold for 24 hours.</p>
+      <span class="price">$20.00</span>
+      <button>Add to Cart</button>
+    </article>
+
+    <article class="product">
+      <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT6goJfD-jvYIWxnUZDe_2x9OQVdkYA0SUsyICA1oLEHFG8h0iSzqOiFEBJowiIPHAq1pBmMxzKpCSzit8f-pRXcU6_jYEIAG_NLUIPuNd-l1niodPgebsdeA">
+      <h2>Wireless Headphones</h2>
+      <p>Noise-cancelling headphones with 20 hours battery life.</p>
+      <span class="price">$75.00</span>
+      <button>Add to Cart</button>
+    </article>
+
+    <article class="product">
+      <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MXLJ3ref_VW_34FR+watch-case-42-aluminum-jetblack-nc-s10_VW_34FR+watch-face-42-aluminum-jetblack-s10_VW_34FR?wid=5120&hei=3280&bgc=fafafa&trim=1&fmt=p-jpg&qlt=80&.v=SmNOTU80TDhXckVBUGdaWWZTZVBXcDNqbENGcEFFTlJVaXJwL2VzdGxEMU9NU1VZS1dIdzdkNjZzejNRdFdUZzBnRnJNVU50TjZtbUN3ZjYvVksrL1FtTHNhRmRKQkE2OXJHRVEvRTFWdXVoSHlqYUY2YWdsek45M29HTWxyVHhWNEM0ZHZzMzMzajJiOGZuamRiTE9rUVN3R3VxZWhYYXgwOHljYmZFMXBocmMyRTN3NCt6QkoxaUdRb0FBay9VYktGTHdENW9lYUFnak5pcy9ReEdDVGFYRW5lZTlQWUFSemFVTERGOFVXQ0pMTGI4QWxGbG1DY25rS1FILzcyQg">
+      <h2>Smartwatch Pro</h2>
+      <p>Track your health, workouts, and notifications on the go.</p>
+      <span class="price">$120.00</span>
+      <button>Add to Cart</button>
+    </article>
+
+    <article class="product sold">
+      <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRyyb6-WHseoDQNtHbYtVe7n1jzXrxqRjRRz6G5LIx6d-IaB7DrHwZyPo1YUtTL-pYN2trC5vzAH_QRbUow_cmC5kPxruDx9t4WaFfytjFy5nkiEK8Blt0WNFt63ToOEP_8qkV-Og&usqp=CAc">
+      <h2>Gaming Mouse</h2>
+      <p>High precision with customizable RGB lighting.</p>
+      <span class="price">$45.00</span>
+      <span class="sold-out" aria-label="sold out">Sold Out</span>
+    </article>
+
+    <article class="product">
+      <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTGNKrO-OkicE3CBbFaUf8Vvh9BDIN7Y4Xs6nu-M8CPBPA35bvS-8D5IU8KbDr_6xvjrdl07Babvo38-B3rECTJzRxSQsMLSIFWkRe5zju1tZZ4GfMXPBEETiY&usqp=CAc">
+      <h2>Organic Cotton T-shirt</h2>
+      <p>Soft, eco-friendly, and available in all sizes.</p>
+      <span class="price">$25.00</span>
+      <button>Add to Cart</button>
+    </article>
+
+  </section>
+
+</body>
+</html>
